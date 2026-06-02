@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@capacitor-firebase/authentication": "^8.0.1",
+    "@capacitor/cli": "^8.0.1",
+    "@capacitor/core": "^8.0.1",
+    "firebase": "^12.8.0"
+  }
+}
